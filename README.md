@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="docs/logo.png" alt="EchoSticker" width="230">
 
@@ -82,15 +83,24 @@ O EchoSticker funciona no **Google Chrome** e no **Microsoft Edge** atualizados.
 
 ## Comunidade
 
+<div align="center">
+  <h3>💚 Faça parte da nossa comunidade</h3>
+
+  <p>Descubra novas figurinhas, compartilhe suas criações e acompanhe as novidades do EchoSticker.</p>
+
+  <a href="https://whatsapp.com/channel/0029VbC1SGY5PO127ui8yj0L">
+    <img src="https://img.shields.io/badge/Canal%20do%20WhatsApp-128C4C?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="Canal do WhatsApp">
+  </a>
+  <a href="https://www.instagram.com/quemebrayan/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram">
+  </a>
+</div>
+
+<br>
+
 O EchoSticker também é um espaço para compartilhar criatividade. Ajude a expandir nosso acervo de figurinhas usando a opção **Compartilhar com a comunidade** após criar uma figurinha.
 
 O compartilhamento é voluntário: a extensão abre a conversa com o desenvolvedor, e você confirma o envio separadamente. Envie apenas conteúdo que tenha autorização para divulgar. Sua criação poderá ser publicada no acervo público, e seu número ficará visível ao destinatário no WhatsApp.
-
-**Canal de figurinhas no WhatsApp:** link oficial em breve.
-
-<!-- Substituir a linha acima pelo link oficial do canal assim que for informado. -->
-
-**Instagram:** [@quemebrayan](https://www.instagram.com/quemebrayan/)
 
 ## Qualidade e compatibilidade
 
